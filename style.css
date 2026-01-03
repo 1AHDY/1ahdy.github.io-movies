@@ -1,0 +1,53 @@
+body {
+    background-color: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.player-container {
+    width: 700px;
+    background: #0e0d0d;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+video {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+button {
+    padding: 6px 10px;
+    border: none;
+    border-radius: 5px;
+    background: #140158;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #070025;
+}
+
+h2{
+    color:#94e6f5
+}
+h2:hover{
+    color: #056b72;
+}
+
+input[type="range"] {
+    flex: 1;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Movie Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player-container">
+        <h2> Topaz Movie Player</h2>
+
+        <video id="videoPlayer">
+            <source src="movie.mp4" type="video/mp4">
+            
+        </video>
+
+        <div class="controls">
+            <button onclick="playVideo()">▶ Play</button>
+            <button onclick="pauseVideo()">⏸ Pause</button>
+            <button onclick="stopVideo()">⏹ Stop</button>
+
+            <input type="range" id="seekBar" value="0">
+
+            <button onclick="fullScreen()">⛶ Fullscreen</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
